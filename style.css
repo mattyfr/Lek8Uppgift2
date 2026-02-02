@@ -1,0 +1,45 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+}
+aside{
+    display: flex;
+    flex-direction: column;
+}
+header{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+}
+footer{
+    justify-items: center;
+}
+@media only screen and (max-width: 767px){
+    body{
+        display: flex;
+        flex-direction: column;
+        background-color: blue;
+    }
+        #imgtree{
+        display: none;
+    }
+    #hideOnTablet{
+        display: none;
+    }
+    aside{
+        display: none;
+    }
+
+}
+@media only screen and (min-width: 768px) and (max-width: 1199px){
+    body{
+        background-color: red;
+        grid-template-columns: 1fr 6fr;
+    }
+    #imgtree{
+        display: none;
+    }
+    #hideOnTablet{
+        display: none;
+    }
+}
